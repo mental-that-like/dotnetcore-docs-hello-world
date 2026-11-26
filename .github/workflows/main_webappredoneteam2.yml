@@ -52,4 +52,4 @@ jobs:
           app-name: 'webAppRedoneTeam2'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_B7306DFB343949C79E90F89296228390 }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_F4ACDAF82A8B4BD593B826F16CEF5CAD }}
